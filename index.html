@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login Page</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+
+  <body class="bg-gray-300 min-h-screen flex items-center justify-center">
+    <!-- CARD -->
+    <div
+      class="w-[900px] h-[500px] bg-gray-200 rounded-3xl flex overflow-hidden shadow-lg"
+    >
+      <!-- KIRI (GAMBAR) -->
+      <div class="w-1/2">
+        <img
+          src="images/Cat.jpg"
+          alt="login image"
+          class="w-full h-full object-cover"
+        />
+      </div>
+
+      <!-- KANAN (FORM) -->
+      <div class="w-1/2 px-12 flex flex-col justify-center">
+        <h2 class="text-2xl font-semibold mb-6">
+          <span class="text-[#b89b7a]">Masukkan</span> Akun
+        </h2>
+
+        <!-- Email -->
+        <label class="text-sm mb-1">Email</label>
+        <input
+          type="email"
+          class="mb-4 px-4 py-2 rounded-full bg-gray-100 shadow-inner shadow-black/10 focus:outline-none focus:ring-2 focus:ring-[#b89b7a]/40"
+        />
+
+        <!-- Password -->
+        <label class="text-sm mb-1">Password</label>
+        <input
+          type="password"
+          class="mb-4 px-4 py-2 rounded-full bg-gray-100 shadow-inner shadow-black/10 focus:outline-none focus:ring-2 focus:ring-[#b89b7a]/40"
+        />
+
+        <!-- OR -->
+        <div class="flex items-center my-4">
+          <div class="flex-grow h-px bg-gray-400/60"></div>
+          <span class="px-3 text-sm text-gray-600">Or</span>
+          <div class="flex-grow h-px bg-gray-400/60"></div>
+        </div>
+
+        <!-- Google -->
+        <button
+          class="bg-white py-2 rounded-full mb-3 flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition"
+        >
+          <img
+            src="https://www.svgrepo.com/show/475656/google-color.svg"
+            class="w-5"
+          />
+          Log in with Google
+        </button>
+
+        <!-- Apple -->
+        <button
+          class="bg-white py-2 rounded-full mb-6 flex items-center justify-center gap-2 shadow-md hover:shadow-lg transition"
+        >
+          <img src="images/apple.png" class="w-10" />
+          Log in with Apple
+        </button>
+
+        <!-- LOGIN -->
+        <button
+          class="bg-[#b89b7a] text-white py-2 rounded-full font-semibold shadow-md hover:shadow-lg transition"
+        >
+          LOGIN
+        </button>
+
+        <!-- SIGN UP -->
+        <p class="text-sm text-center mt-4 text-gray-600">
+          Tidak punya akun?
+          <a
+            href="signup.html"
+            class="text-[#b89b7a] font-semibold hover:underline"
+          >
+            Sign up
+          </a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
